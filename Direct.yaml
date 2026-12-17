@@ -5,6 +5,7 @@ payload:
   #custom
   - DOMAIN-SUFFIX,kukutu8.com
   - DOMAIN-SUFFIX,duckdns.org
+  - DOMAIN-SUFFIX,pp.ua
   - DOMAIN,dcg.microsoft.com
   - DOMAIN,vocalremover.org
   - IP-CIDR,88.80.135.184
