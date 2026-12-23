@@ -48,4 +48,4 @@ payload:
   - DOMAIN-SUFFIX,listdl.com
   - DOMAIN-SUFFIX,singaporepaya.com
   - DOMAIN-SUFFIX,onezapp.com
-
+  - IP-CIDR,43.174.231.0/24,no-resolve
